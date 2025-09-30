@@ -5,6 +5,6 @@
 *  [Оценка идей](./Оценка-идей)  
 
 ###  Эксперты:
-* [a-egorovva](https://github.com/a-egorovva)
-* [Balloon15](https://github.com/Balloon15)
+* [a-egorovva](https://github.com/a-egorovva) (Ангелина Егорова)
+* [Balloon15](https://github.com/Balloon15) (Михаил Гололобов)
 
