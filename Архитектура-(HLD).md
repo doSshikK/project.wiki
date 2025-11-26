@@ -1,1 +1,1 @@
-пллпо
+![HLD Architecture](https://github.com/username/repository/raw/main/wiki-images/1.png)
